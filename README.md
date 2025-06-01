@@ -1,4 +1,4 @@
-# Sloped Edge - Sass mixin
+# ObjectiveHexagon
 
 With this powerful Sass mixin (uses `scss` syntax), you'll be able to build sloped section edges with a consistent angle.
 It uses most basic `css` properties, mainly just a `border`... No `transforms` or `clip-path` properties, no `svg` images.
@@ -6,17 +6,17 @@ It uses most basic `css` properties, mainly just a `border`... No `transforms` o
 
 ## Installation (pick one)
 
-1. [Download latest release](https://github.com/dvlden/sloped-edge/releases)
-2. `git clone https://github.com/dvlden/sloped-edge.git`
-3. `yarn add sloped-edge`
-4. `npm i sloped-edge`
+1. [Download latest release](https://github.com/dvlden/ObjectiveHexagon/releases)
+2. `git clone https://github.com/dvlden/ObjectiveHexagon.git`
+3. `yarn add ObjectiveHexagon`
+4. `npm i ObjectiveHexagon`
 
 
 ## Usage
 
 ```scss
 // import mixin
-@import '~sloped-edge';
+@import '~ObjectiveHexagon';
 
 // set variable for a color
 $dark-gray: #292929;
@@ -28,8 +28,8 @@ $dark-gray: #292929;
   min-height: 50vh;
   
   // let the mixin do the magic
-  @include sloped-edge-root;
-  @include sloped-edge($dark-grey, 'right');
+  @include ObjectiveHexagon-root;
+  @include ObjectiveHexagon($dark-grey, 'right');
 }
 ```
 
@@ -51,8 +51,8 @@ $dark-gray: #292929;
 
 | Variable              | Default Value       | Possible Value |
 | --------------------- | ------------------- | -------------- |
-| `$sloped-edge-height` | `5rem`              | -              |
-| `$sloped-edge-layout` | `'y'`               | `x`, `y`       |
+| `$ObjectiveHexagon-height` | `5rem`              | -              |
+| `$ObjectiveHexagon-layout` | `'y'`               | `x`, `y`       |
 
 
 ## Examples
@@ -60,8 +60,8 @@ $dark-gray: #292929;
 You'll find two examples that include all possible variations. The only difference between these examples is a layout...
 You can download this whole project and open examples locally or you may check live examples _(hosted on GitHub Pages)_:
 
-- [Sloped Edge - Vertical Example](https://dvlden.github.io/sloped-edge/vertical/)
-- [Sloped Edge - Horizontal Example](https://dvlden.github.io/sloped-edge/horizontal/)
+- [Sloped Edge - Vertical Example](https://dvlden.github.io/ObjectiveHexagon/vertical/)
+- [Sloped Edge - Horizontal Example](https://dvlden.github.io/ObjectiveHexagon/horizontal/)
 
 
 ## Browser Support
